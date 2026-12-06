@@ -1,0 +1,575 @@
+
+/* =================================
+   GENERAL PAGE DESIGN
+================================= */
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f7f9fc;
+    color: #243247;
+    line-height: 1.6;
+}
+
+/* HEADER */
+
+.tag {
+    display: block;
+    width: fit-content;
+    margin: 0 auto 15px;
+    background-color: #e3edff;
+    color: #2453a6;
+    padding: 9px 18px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+header {
+    background-color: #14213D;
+    color: white;
+    padding: 20px;
+}
+
+.header-inner {
+    max-width: 1100px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.brand {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+    border-radius: 6px;
+}
+
+nav a:hover {
+    background-color: #29496f;
+}
+
+/* ACTIVE NAVIGATION */
+
+nav a[aria-current="page"] {
+    background-color: #29496f;
+    font-weight: bold;
+}
+
+/* MAIN CONTENT */
+
+main {
+    max-width: 1100px;
+    margin: auto;
+    padding: 30px;
+}
+
+/* HERO SECTION */
+
+.hero {
+    background-color: #263238;
+    color: white;
+    padding: 40px;
+    border-radius: 15px;
+    margin-bottom: 25px;
+}
+
+.hero p {
+    font-size: 17px;
+}
+
+h1 {
+    font-size: 38px;
+}
+
+h2, h3 {
+    margin-top: 20px;
+    margin-bottom: 20px;
+    color: #142d4e;
+}
+
+/* PRIVACY RISKS GRID */
+
+.my-grid {
+    display: flex;
+    gap: 20px;
+    margin: 25px 0;
+    flex-direction: row;
+}
+
+.risk-box {
+    flex: 1;
+    padding: 20px;
+    background-color: #e2ecf5;
+    border-top: 3px solid #3157d5;
+    border-radius: 10px;
+}
+
+.risk-box h3 {
+    font-size: 18px;
+    margin-top: 0;
+}
+
+.risk-box p {
+    font-size: 15px;
+}
+
+/* BUTTON */
+
+.button {
+    display: inline-block;
+    background-color: white;
+    color: #142d4e;
+    text-decoration: none;
+    padding: 10px 15px;
+    border-radius: 8px;
+    font-weight: bold;
+    margin: 5px;
+}
+
+.button:hover {
+    background-color: #dbeafe;
+}
+
+/* GRID AND CARDS */
+
+.grid {
+    display: flex;
+    gap: 20px;
+    margin: 20px 0;
+    align-items: stretch;
+}
+
+.card {
+    background-color: white;
+    padding: 20px;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    flex: 1;
+    min-width: 0;
+}
+
+/* ICON */
+
+.icon {
+    background-color: #eaf2ff;
+    color: #2563eb;
+    padding: 10px;
+    border-radius: 8px;
+    display: inline-block;
+}
+
+/* CALLOUT */
+
+.callout {
+    background-color: #eaf2ff;
+    border-left: 4px solid #000000;
+    padding: 15px;
+    margin: 20px 0;
+}
+
+.warning {
+    background-color: #fff7e8;
+    border-left: 4px solid orange;
+}
+
+/* PRIVACY RISK CALLOUT */
+
+.risk-callout {
+    background-color: #eaf2ff;
+    border-left: 4px solid #2563eb;
+    padding: 15px;
+    margin: 20px 0;
+    border-radius: 8px;
+}
+
+/* EXAMPLES */
+
+.example {
+    background-color: white;
+    border: 1px dashed #9bb8df;
+    padding: 15px;
+    margin: 15px 0;
+    border-radius: 10px;
+}
+
+/* LISTS */
+
+li {
+    margin-bottom: 8px;
+}
+
+/* FOOTER */
+
+footer {
+    background-color: #14213D;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+footer a {
+    color: #bfdbfe;
+}
+
+.small {
+    color: #64748b;
+    font-size: 14px;
+}
+
+footer .small {
+    color: #d1dced;
+}
+
+/* =================================
+   PRIVACY RISKS PAGE - PICTURES
+================================= */
+
+.photo-feature {
+    margin: 30px auto;
+    text-align: center;
+}
+
+.photo-feature img {
+    width: 100%;
+    max-width: 850px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 15px;
+    display: block;
+    margin: auto;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.10);
+}
+
+.photo-feature p {
+    color: #63708a;
+    font-size: 14px;
+    margin-top: 12px;
+    line-height: 1.7;
+}
+
+/* =================================
+   INTERACTIVE PRIVACY CHECKLIST
+================================= */
+
+.checklist-card {
+    margin-top: 20px;
+}
+
+.checklist-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px;
+    margin: 10px 0;
+    background: #f4f7fc;
+    border-radius: 10px;
+}
+
+.checklist-item input {
+    width: 19px;
+    height: 19px;
+    cursor: pointer;
+    accent-color: #3157d5;
+}
+
+.checklist-item label {
+    cursor: pointer;
+    color: #17233d;
+    line-height: 1.5;
+}
+
+.checklist-progress {
+    margin-top: 25px;
+}
+
+.progress-info {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    gap: 10px;
+}
+
+#progress-text {
+    color: #3157d5;
+    font-weight: bold;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 10px;
+    background: #dce3f0;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+#progress-fill {
+    width: 0%;
+    height: 100%;
+    background: #16a36a;
+    border-radius: 20px;
+    transition: width 0.3s ease;
+}
+
+#checklist-message {
+    margin-top: 15px;
+    font-weight: 600;
+    color: #63708a;
+}
+
+#checklist-message.completed {
+    color: #16834f;
+}
+
+/* =================================
+   REAL-LIFE STUDENT EXAMPLE
+================================= */
+
+.example-question {
+    margin: 12px 0;
+    padding: 12px 16px;
+    background: #f2f6ff;
+    border-left: 4px solid #3157d5;
+    border-radius: 8px;
+}
+
+.example-question h3 {
+    margin: 0 0 5px;
+}
+
+.example-question p {
+    margin: 0;
+}
+
+.example-grid {
+    display: flex;
+    gap: 16px;
+    align-items: stretch;
+}
+
+.example-card {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 16px;
+}
+
+.example-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+    border-radius: 8px;
+    margin: 0 auto;
+}
+
+.example-card h3,
+.example-card p {
+    margin: 4px 0;
+}
+
+.example-label {
+    width: fit-content;
+    padding: 5px 9px;
+    border-radius: 15px;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: .5px;
+}
+
+.unsafe-label {
+    color: #b42318;
+    background: #fee4e2;
+}
+
+.safe-label {
+    color: #087443;
+    background: #dcfce7;
+}
+
+.example-button {
+    margin-top: 8px;
+    cursor: pointer;
+    border: none;
+    padding: 9px 12px;
+    font-size: 13px;
+    border-radius: 6px;
+}
+
+.unsafe-button {
+    background: #c93636;
+    color: white;
+}
+
+.safe-button {
+    background: #16834f;
+    color: white;
+}
+
+/* EXAMPLE RESULT */
+
+.example-result {
+    margin-top: 15px;
+    padding: 15px;
+    border-radius: 9px;
+    background: #f2f5fa;
+    border: 1px solid #dce3f0;
+}
+
+.example-result h3 {
+    margin-top: 0;
+    font-size: 17px;
+}
+
+.example-result p {
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+
+.example-result.unsafe-result {
+    background: #fff1f0;
+    border-color: #f5b8b3;
+}
+
+.example-result.safe-result {
+    background: #edfff4;
+    border-color: #a7e5bd;
+}
+
+/* =================================
+   SAFETY TIPS PAGE
+================================= */
+
+.safety-main-image {
+    width: 100%;
+    max-height: 350px;
+    object-fit: cover;
+    display: block;
+    border-radius: 12px;
+    margin: 20px auto;
+}
+
+.safety-card {
+    padding: 22px;
+}
+
+.safety-card h3 {
+    margin-top: 0;
+}
+
+.prompt-card {
+    padding: 22px;
+}
+
+.prompt-card h3 {
+    margin-top: 12px;
+}
+
+.unsafe-prompt {
+    border-top: 4px solid #d9534f;
+}
+
+.safe-prompt {
+    border-top: 4px solid #32966f;
+}
+
+.safety-checklist-section {
+    margin-top: 35px;
+}
+
+.safety-checklist-section .checklist-card {
+    max-width: 750px;
+    margin: 20px auto;
+}
+
+.references-section {
+    margin-top: 35px;
+    margin-bottom: 35px;
+}
+
+.source-list li {
+    margin-bottom: 18px;
+    line-height: 1.7;
+}
+
+.image-credits-section {
+    margin-top: 35px;
+    padding-top: 15px;
+    border-top: 1px solid #dce3f0;
+}
+
+/* =================================
+   RESPONSIVE DESIGN
+================================= */
+
+@media screen and (max-width: 700px) {
+
+    .grid {
+        flex-direction: column;
+    }
+
+    .my-grid {
+        flex-direction: column;
+    }
+
+    .example-grid {
+        flex-direction: column;
+    }
+
+    .header-inner {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    nav {
+        width: 100%;
+    }
+
+    nav a {
+        padding: 8px;
+    }
+
+    main {
+        padding: 20px;
+    }
+
+    .hero {
+        padding: 25px;
+    }
+
+    h1 {
+        font-size: 30px;
+    }
+
+    .photo-feature img {
+        height: 220px;
+    }
+
+    .example-card img {
+        height: 180px;
+    }
+
+    .safety-main-image {
+        max-height: 230px;
+    }
+
+    .safety-card,
+    .prompt-card {
+        padding: 18px;
+    }
+}

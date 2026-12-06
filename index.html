@@ -1,0 +1,535 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="A student-friendly guide to protecting personal information when using AI tools.">
+
+    <title>Home | AI Privacy Guide</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- =================================
+         HEADER AND NAVIGATION
+    ================================== -->
+
+    <header>
+        <div class="header-inner">
+
+            <div class="brand">
+                AI <span>PRIVACY GUIDE</span>
+            </div>
+
+            <nav aria-label="Main navigation">
+                <a href="index.html" aria-current="page">Home</a>
+                <a href="risks.html">Privacy Risks</a>
+                <a href="safety-tips.html">Safety Tips</a>
+            </nav>
+
+        </div>
+    </header>
+
+    <main>
+
+        <section class="hero">
+
+            <h1>Your Privacy Matters.</h1>
+
+            <p>
+                AI tools can help us study, write, create, and solve problems.
+                But before sharing information with an AI tool, we should think
+                about what we are giving away and how it may be handled.
+            </p>
+
+            <a class="button" href="risks.html">
+                Explore privacy risks
+            </a>
+
+            <a class="button secondary" href="safety-tips.html">
+                Learn safety tips
+            </a>
+
+        </section>
+
+        <section class="introduction-section">
+
+            <span class="tag">WELCOME TO THE GUIDE</span>
+
+            <h2>What is personal information?</h2>
+
+            <p>
+                Personal information is information that identifies a person
+                or can help someone identify them. It may include a person's
+                name, contact details, address, school information, account
+                details, or other details connected to them.
+            </p>
+
+            <h2>Why does AI privacy matter?</h2>
+
+            <p>
+                When we type a prompt, upload a file, or share an image with
+                an AI tool, we are providing information to a digital service.
+                Depending on the tool and its settings, information may be
+                processed or stored according to its privacy practices.
+                That is why it is important to understand the service before
+                sharing personal details.
+            </p>
+
+        </section>
+
+        <section class="information-section">
+
+            <div class="grid">
+
+                <article class="card">
+
+                    <h3>Know what you share</h3>
+
+                    <p>
+                        Check your prompt and attachments before submitting
+                        them. Remove details that are not needed.
+                    </p>
+
+                </article>
+
+
+                <article class="card">
+
+                    <h3>Protect your identity</h3>
+
+                    <p>
+                        Avoid sharing passwords, identification numbers,
+                        private records, or confidential information.
+                    </p>
+
+                </article>
+
+
+                <article class="card">
+
+                    <h3>Check privacy settings</h3>
+
+                    <p>
+                        Read the tool's privacy information and review
+                        available data controls and permissions.
+                    </p>
+
+                </article>
+
+            </div>
+
+            <div class="callout">
+
+                <strong>Remember:</strong>
+                If an AI tool can help without knowing who you are,
+                leave identifying details out of your prompt.
+
+            </div>
+
+        </section>
+
+        <section class="checklist-section">
+
+            <span class="tag">STAY SAFE ONLINE</span>
+
+            <h2>Before You Use an AI Tool</h2>
+
+            <p>
+                Before entering a prompt, uploading a file, or sharing
+                an image with an AI tool, take a moment to check whether
+                your information is safe to share.
+            </p>
+
+
+            <div class="card checklist-card">
+
+                <h3>Privacy Checklist</h3>
+
+                <p>
+                    Tick each box after completing the privacy check.
+                </p>
+
+
+                <div class="checklist-item">
+
+                    <input type="checkbox" id="check1">
+
+                    <label for="check1">
+                        Am I sharing personal information?
+                    </label>
+
+                </div>
+
+
+                <div class="checklist-item">
+
+                    <input type="checkbox" id="check2">
+
+                    <label for="check2">
+                        Does the AI really need this information?
+                    </label>
+
+                </div>
+
+
+                <div class="checklist-item">
+
+                    <input type="checkbox" id="check3">
+
+                    <label for="check3">
+                        Have I removed private details?
+                    </label>
+
+                </div>
+
+
+                <div class="checklist-item">
+
+                    <input type="checkbox" id="check4">
+
+                    <label for="check4">
+                        Do I understand the tool's privacy settings?
+                    </label>
+
+                </div>
+
+                <div class="checklist-progress">
+
+                    <div class="progress-info">
+
+                        <strong>Your Progress</strong>
+
+                        <span id="progress-text">
+                            0/4 completed
+                        </span>
+
+                    </div>
+
+
+                    <div class="progress-bar">
+
+                        <div id="progress-fill"></div>
+
+                    </div>
+
+                </div>
+
+
+                <p id="checklist-message" aria-live="polite">
+                    Complete the checklist before sharing information with AI.
+                </p>
+
+
+                <button
+                    type="button"
+                    id="reset-checklist"
+                    class="button secondary">
+
+                    Reset Checklist
+
+                </button>
+
+            </div>
+
+        </section>
+
+        <section class="real-life-section">
+
+            <h2>Real-Life Student Example</h2>
+
+            <p>
+                Imagine that you need help organizing your classmates'
+                grades using an AI tool. Which practice would better
+                protect their privacy?
+            </p>
+
+
+            <div class="example-question">
+
+                <h3>What would you do?</h3>
+
+                <p>
+                    Choose between the two practices below.
+                </p>
+
+            </div>
+
+
+            <div class="grid example-grid">
+
+                <article class="card example-card">
+
+                    <div class="example-label unsafe-label">
+                        UNSAFE CHOICE
+                    </div>
+
+
+                    <img
+                        src="images/unsafe-choice.png"
+                        alt="Example of sharing real student information with an AI tool"
+                    >
+
+
+                    <h3>Sharing Real Information</h3>
+
+                    <p>
+                        Uploading a class list with real students' names,
+                        phone numbers, and grades to an AI tool.
+                    </p>
+
+
+                    <button
+                        type="button"
+                        class="button example-button unsafe-button"
+                        onclick="showExampleResult('unsafe')">
+
+                        Choose Unsafe
+
+                    </button>
+
+                </article>
+
+                <article class="card example-card">
+
+                    <div class="example-label safe-label">
+                        SAFE CHOICE
+                    </div>
+
+
+                    <img
+                        src="images/safe-choice.png"
+                        alt="Example of protecting student privacy by using fictional information"
+                    >
+
+
+                    <h3>Using Sample Information</h3>
+
+                    <p>
+                        Using fictional names like Student 1 and Student 2
+                        with sample grades instead of real student details.
+                    </p>
+
+
+                    <button
+                        type="button"
+                        class="button example-button safe-button"
+                        onclick="showExampleResult('safe')">
+
+                        Choose Safe
+
+                    </button>
+
+                </article>
+
+            </div>
+
+            <div
+                id="example-result"
+                class="example-result"
+                aria-live="polite">
+
+                <h3>Your Answer Will Appear Here</h3>
+
+                <p>
+                    Click one of the choices to see the explanation.
+                </p>
+
+            </div>
+
+            <div class="callout">
+
+                <strong>Key Lesson:</strong>
+
+                Use fictional or anonymized information whenever possible
+                to protect other people's privacy.
+
+            </div>
+
+        </section>
+
+        <section class="explore-section">
+
+            <h2>Explore the website</h2>
+
+            <p>
+                Continue to
+                <a href="risks.html">Privacy Risks</a>
+                to learn about possible concerns, then visit
+                <a href="safety-tips.html">Safety Tips</a>
+                for practical ways to use AI more carefully.
+            </p>
+
+        </section>
+
+    </main>
+
+    <footer>
+
+        <p>IT111: Introduction to Computing</p>
+
+        <p>2026 AI Privacy Guide. All rights reserved.</p>
+
+        <p>
+            Project: Protecting Personal Information When Using AI Tools
+        </p>
+
+        <p>
+            Group Members: Capunan, Centillas, Mayormita
+        </p>
+
+        <p class="small">
+            Educational project. Always check the privacy policy
+            and settings of the AI service you use.
+        </p>
+
+    </footer>
+
+    <script>
+
+        const checkboxes = document.querySelectorAll(
+            '.checklist-item input[type="checkbox"]'
+        );
+
+        const progressText = document.getElementById("progress-text");
+
+        const progressFill = document.getElementById("progress-fill");
+
+        const message = document.getElementById("checklist-message");
+
+        const resetButton = document.getElementById("reset-checklist");
+
+
+        function updateChecklist() {
+
+            let completed = 0;
+
+            checkboxes.forEach(function(checkbox) {
+
+                if (checkbox.checked) {
+                    completed++;
+                }
+
+            });
+
+
+            let total = checkboxes.length;
+
+            let percentage = (completed / total) * 100;
+
+
+            progressText.textContent =
+                completed + "/" + total + " completed";
+
+            progressFill.style.width = percentage + "%";
+
+
+            if (completed === total) {
+
+                message.textContent =
+                    "Great job! You completed the privacy checklist. You are ready to use AI more carefully.";
+
+                message.classList.add("completed");
+
+            } else {
+
+                message.textContent =
+                    "Complete the checklist before sharing information with AI.";
+
+                message.classList.remove("completed");
+
+            }
+
+        }
+
+
+        checkboxes.forEach(function(checkbox) {
+
+            checkbox.addEventListener("change", updateChecklist);
+
+        });
+
+
+        resetButton.addEventListener("click", function() {
+
+            checkboxes.forEach(function(checkbox) {
+
+                checkbox.checked = false;
+
+            });
+
+            updateChecklist();
+
+        });
+
+    </script>
+    
+    <script>
+
+        function showExampleResult(choice) {
+
+            const result = document.getElementById("example-result");
+
+
+            if (choice === "unsafe") {
+
+                result.className = "example-result unsafe-result";
+
+                result.innerHTML = `
+
+                    <h3>Not Recommended! Be Careful.</h3>
+
+                    <p>
+                        Sharing real students' names, phone numbers,
+                        and grades can expose their personal and academic
+                        information. These details should not be shared
+                        unnecessarily.
+                    </p>
+
+                    <p>
+                        <strong>Remember:</strong>
+                        Always protect other people's personal information.
+                    </p>
+
+                `;
+
+            } else {
+
+                result.className = "example-result safe-result";
+
+                result.innerHTML = `
+
+                    <h3>Great Choice! You Protected Their Privacy!</h3>
+
+                    <p>
+                        Using fictional names and sample grades allows
+                        you to complete your task without exposing real
+                        students' personal information.
+                    </p>
+
+                    <p>
+                        <strong>Remember:</strong>
+                        Use sample or anonymized information whenever possible.
+                    </p>
+
+                `;
+
+            }
+
+
+            result.scrollIntoView({
+                behavior: "smooth",
+                block: "nearest"
+            });
+
+        }
+
+    </script>
+
+</body>
+</html>
